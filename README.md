@@ -63,6 +63,7 @@
 
   **Four Golden Signals** — надёжность системы в целом: задержка, трафик, ошибки и насыщение сервиса.
 
+  Материалы раздела:
   - [Prometheus и PromQL](monitoring/prometheus/index.md) — сбор метрик (scrape), типы метрик, язык запросов PromQL, recording rules и алерты.
 
   - [Alerting](monitoring/alerting.md)
